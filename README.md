@@ -1,17 +1,18 @@
-#Luadingo, a language learning app prototype
+# Luadingo, a language learning app prototype
+
 It has,
 - 5 quizzes of 5 languages
 - a leaderboard
 - add friend / send request logic
 - badges and titles that shows progress
 - an admin account that can manage the app
-
+---
 ##Demo Video
 
 
 https://github.com/user-attachments/assets/b4c65285-e732-4b58-b719-24fb659776d2
 
-
+---
 ## Available Scripts
 
 In the project directory, you can run:
